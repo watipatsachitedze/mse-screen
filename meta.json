@@ -14,7 +14,7 @@
   "tambalaLast": "2018-06-12",
   "kwachaFirst": "2018-06-14",
   "first": "15 May 2009",
-  "last": "30 December 2026",
+  "last": "31 December 2026",
   "priceBasis": "As printed, in Malawi kwacha. Sheets that state '100 tambala = 1 kwacha' are divided by 100. From 1 March 2011 the sheet says the close is that day's VWAP. A close is kept only when it agrees with a single well-formed market cap \u00f7 shares within 25%. A garbled market-cap figure is never turned into a price. Gaps above 1% are flagged. Split adjustment is applied only when the share count and the price move by the same factor; rights issues and reconstructions are listed and left unadjusted. FMB is not spliced into FMBCH, and OML is not spliced into OMU.",
   "symbols": [
     "AIRTEL",
