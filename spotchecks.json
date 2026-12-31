@@ -1,0 +1,268 @@
+[
+  {
+    "date": "2009-05-15",
+    "masi": 4980.83,
+    "dsi": null,
+    "fsi": 251.37,
+    "reportId": 6,
+    "counter": {
+      "symbol": "NBM",
+      "close": 59.0,
+      "shares": 456690800,
+      "gap": 0,
+      "reportId": 6
+    }
+  },
+  {
+    "date": "2010-01-04",
+    "masi": 5154.95,
+    "dsi": 4087.19,
+    "fsi": 314.21,
+    "reportId": 161,
+    "counter": {
+      "symbol": "NBM",
+      "close": 59.0,
+      "shares": 466019138,
+      "gap": 0,
+      "reportId": 161
+    }
+  },
+  {
+    "date": "2011-01-07",
+    "masi": 4963.43,
+    "dsi": 3930.86,
+    "fsi": 351.92,
+    "reportId": 414,
+    "counter": {
+      "symbol": "NBM",
+      "close": 58.65,
+      "shares": 466735038,
+      "gap": 0,
+      "reportId": 414
+    }
+  },
+  {
+    "date": "2012-01-03",
+    "masi": 5367.7,
+    "dsi": 4237.01,
+    "fsi": 535.42,
+    "reportId": 660,
+    "counter": {
+      "symbol": "NBM",
+      "close": 52.5,
+      "shares": 466926438,
+      "gap": 0,
+      "reportId": 660
+    }
+  },
+  {
+    "date": "2013-01-02",
+    "masi": 6015.51,
+    "dsi": 4725.51,
+    "fsi": 854.67,
+    "reportId": 910,
+    "counter": {
+      "symbol": "NBM",
+      "close": 55.1,
+      "shares": 466926438,
+      "gap": 0,
+      "reportId": 910
+    }
+  },
+  {
+    "date": "2014-01-02",
+    "masi": 12531.04,
+    "dsi": 9850.19,
+    "fsi": 1709.34,
+    "reportId": 1160,
+    "counter": {
+      "symbol": "NBM",
+      "close": 215.0,
+      "shares": 466926438,
+      "gap": 0,
+      "reportId": 1160
+    }
+  },
+  {
+    "date": "2015-01-05",
+    "masi": 14886.12,
+    "dsi": 11720.43,
+    "fsi": 1759.61,
+    "reportId": 1412,
+    "counter": {
+      "symbol": "NBM",
+      "close": 241.0,
+      "shares": 466926438,
+      "gap": 0,
+      "reportId": 1412
+    }
+  },
+  {
+    "date": "2016-01-04",
+    "masi": 14562.53,
+    "dsi": 11462.87,
+    "fsi": 1762.13,
+    "reportId": 1660,
+    "counter": {
+      "symbol": "NBM",
+      "close": 258.0,
+      "shares": 466931738,
+      "gap": 0,
+      "reportId": 1660
+    }
+  },
+  {
+    "date": "2017-01-03",
+    "masi": 13320.51,
+    "dsi": 10456.92,
+    "fsi": null,
+    "reportId": 1910,
+    "counter": {
+      "symbol": "NBM",
+      "close": 237.12,
+      "shares": 466931738,
+      "gap": 0,
+      "reportId": 1910
+    }
+  },
+  {
+    "date": "2018-01-02",
+    "masi": 21598.07,
+    "dsi": 16272.64,
+    "fsi": 3519.43,
+    "reportId": 2158,
+    "counter": {
+      "symbol": "NBM",
+      "close": 270.08,
+      "shares": 466931738,
+      "gap": 0,
+      "reportId": 2158
+    }
+  },
+  {
+    "date": "2019-01-02",
+    "masi": 28983.53,
+    "dsi": 21318.07,
+    "fsi": 5265.12,
+    "reportId": 2407,
+    "counter": {
+      "symbol": "NBM",
+      "close": 332.02,
+      "shares": 466931738,
+      "gap": 0,
+      "reportId": 2407
+    }
+  },
+  {
+    "date": "2020-01-02",
+    "masi": 30252.43,
+    "dsi": 23599.95,
+    "fsi": 4024.86,
+    "reportId": 2656,
+    "counter": {
+      "symbol": "NBM",
+      "close": 525.0,
+      "shares": 466931738,
+      "gap": 0,
+      "reportId": 2656
+    }
+  },
+  {
+    "date": "2021-01-05",
+    "masi": 32331.52,
+    "dsi": 27700.9,
+    "fsi": 1363.88,
+    "reportId": 2882,
+    "counter": {
+      "symbol": "NBM",
+      "close": 650.0,
+      "shares": 466931738,
+      "gap": 0,
+      "reportId": 2882
+    }
+  },
+  {
+    "date": "2022-01-04",
+    "masi": 45367.68,
+    "dsi": 37061.7,
+    "fsi": 4223.15,
+    "reportId": 3424,
+    "counter": {
+      "symbol": "NBM",
+      "close": 810.12,
+      "shares": 466931738,
+      "gap": 0,
+      "reportId": 3424
+    }
+  },
+  {
+    "date": "2023-01-03",
+    "masi": 62038.27,
+    "dsi": 50806.02,
+    "fsi": 5614.3,
+    "reportId": 3830,
+    "counter": {
+      "symbol": "NBM",
+      "close": 1542.07,
+      "shares": 466931738,
+      "gap": 0,
+      "reportId": 3830
+    }
+  },
+  {
+    "date": "2024-01-02",
+    "masi": 110956.1,
+    "dsi": 86363.26,
+    "fsi": 15793.05,
+    "reportId": 4199,
+    "counter": {
+      "symbol": "NBM",
+      "close": 2101.26,
+      "shares": 466931738,
+      "gap": 0,
+      "reportId": 4199
+    }
+  },
+  {
+    "date": "2025-01-02",
+    "masi": 172036.72,
+    "dsi": 131359.69,
+    "fsi": 27738.47,
+    "reportId": 4571,
+    "counter": {
+      "symbol": "NBM",
+      "close": 3462.17,
+      "shares": 466931738,
+      "gap": 0,
+      "reportId": 4571
+    }
+  },
+  {
+    "date": "2026-01-02",
+    "masi": 598046.99,
+    "dsi": 405769.68,
+    "fsi": 158308.28,
+    "reportId": 4949,
+    "counter": {
+      "symbol": "NBM",
+      "close": 11995.0,
+      "shares": 466931738,
+      "gap": 0,
+      "reportId": 4949
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "masi": 434534.52,
+    "dsi": 324106.19,
+    "fsi": 79663.41,
+    "reportId": 5310,
+    "counter": {
+      "symbol": "NBM",
+      "close": 874.99,
+      "shares": 3735453904,
+      "gap": 0,
+      "reportId": 5310
+    }
+  }
+]
